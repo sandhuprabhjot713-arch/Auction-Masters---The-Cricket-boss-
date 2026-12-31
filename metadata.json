@@ -1,0 +1,6 @@
+{
+  "name": "Auction Masters – The Cricket Boss",
+  "description": "A realistic 3D cricket league auction simulation featuring team selection, a cinematic luxury car arrival, and an interactive indoor 3D auction hall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
